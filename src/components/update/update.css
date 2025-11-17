@@ -1,0 +1,11 @@
+.update-cont{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.update-btn{
+    display: flex;
+    justify-content: center;
+}
